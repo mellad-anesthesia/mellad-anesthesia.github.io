@@ -1,0 +1,14 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Mellad Anesthesia</title><meta name="theme-color" content="#0aa6a6"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mellad Anesthesia"><link rel="stylesheet" href="style.css"></head><body><div class="topbar"><div class="topbar-in"><div class="who"><b id="tbName">Mellad Anesthesia</b><span>امتحانات تخدير بمستويات</span></div></div></div>
+<main class="wrap">
+<section class="view active" id="view-home"><div id="homeBody"></div>
+<div class="small muted" style="text-align:center;margin:18px 0">أسئلة تدريبية أصلية للمراجعة — منصة ميلاد محمد، تقني تخدير</div></section>
+<section class="view" id="view-quiz">
+<div class="quizhead"><button class="btn ghost" id="quitQuiz">✕ خروج</button><span id="qCount" style="font-weight:800"></span></div>
+<div class="progressbar"><i id="qProg" style="width:0"></i></div>
+<div class="card"><div class="qtext en" id="qText" dir="ltr" style="text-align:left"></div><div class="qar" id="qAr"></div><div class="opts" id="qOpts"></div><div class="dots" id="qDots"></div>
+<div class="btnrow"><button class="btn ghost" id="prevQ">السابق</button><button class="btn" id="nextQ">التالي</button></div></div></section>
+<section class="view" id="view-result"><div id="resultBody"></div><button class="btn block" id="backHome" style="margin-top:14px">رجوع للمستويات</button></section>
+</main>
+<div class="installbar hidden" id="installBar"><span>تريد تثبيت Mellad Anesthesia على الشاشة الرئيسية؟</span><button class="btn" id="installYes">تثبيت</button><button class="btn ghost" id="installNo">لا</button></div>
+<div class="toast" id="toast"></div>
+<script src="questions.js"></script><script src="app.js"></script><script>if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js");</script></body></html>
